@@ -14,12 +14,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 7 hrs 28 mins
+Total Time: 6 hrs 30 mins
 
-TypeScript   6 hrs 38 mins         ██████████████████████▒░░   88.90 %
-JSON         48 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.83 %
-Python       1 min                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 %
-TSConfig     0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 %
+TypeScript   6 hrs 27 mins         ████████████████████████▓   99.33 %
+JSON         2 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 %
+Python       0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 %
 ```
 
 <!--END_SECTION:waka-->
