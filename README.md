@@ -14,13 +14,13 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 7 hrs 13 mins
+Total Time: 5 hrs 7 mins
 
-TypeScript   7 hrs 12 mins         ███████████████████████▓░   94.50 %
-Other        23 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.12 %
-Text         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 %
-JSON         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 %
-Python       0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 %
+TypeScript   5 hrs 6 mins          ████████████████████▓░░░░   83.22 %
+Other        59 mins               ████░░░░░░░░░░░░░░░░░░░░░   16.30 %
+Text         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 %
+JSON         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 %
+Python       0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 %
 ```
 
 <!--END_SECTION:waka-->
