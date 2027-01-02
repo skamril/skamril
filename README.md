@@ -16,8 +16,8 @@
 ```txt
 Total Time: 4 mins
 
-TypeScript   4 mins                ████████████▓░░░░░░░░░░░░   50.01 %
-Other        4 mins                ████████████▒░░░░░░░░░░░░   49.99 %
+TypeScript   4 mins                █████████████████████▓░░░   87.21 %
+Other        0 secs                ███▒░░░░░░░░░░░░░░░░░░░░░   12.79 %
 ```
 
 <!--END_SECTION:waka-->
